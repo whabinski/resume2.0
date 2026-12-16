@@ -52,9 +52,9 @@ export default function Header() {
                          text-[clamp(0.7rem,2vw,0.9rem)] py-2"
             >
               <NavLink to="/" className={link} onClick={() => setOpen(false)}>Profile</NavLink>
+              <NavLink to="/education" className={link} onClick={() => setOpen(false)}>Education</NavLink>
               <NavLink to="/experience" className={link} onClick={() => setOpen(false)}>Experience</NavLink>
               <NavLink to="/projects" className={link} onClick={() => setOpen(false)}>Projects</NavLink>
-              <NavLink to="/education" className={link} onClick={() => setOpen(false)}>Education</NavLink>
               <NavLink to="/courses" className={link} onClick={() => setOpen(false)}>Courses</NavLink>
               <NavLink to="/skills" className={link} onClick={() => setOpen(false)}>Skills</NavLink>
             </nav>
@@ -80,9 +80,9 @@ export default function Header() {
                        text-[clamp(0.7rem,1.1vw,1rem)]"
           >
             <NavLink to="/" className={link}>Profile</NavLink>
+            <NavLink to="/education" className={link}>Education</NavLink>
             <NavLink to="/experience" className={link}>Experience</NavLink>
             <NavLink to="/projects" className={link}>Projects</NavLink>
-            <NavLink to="/education" className={link}>Education</NavLink>
             <NavLink to="/courses" className={link}>Courses</NavLink>
             <NavLink to="/skills" className={link}>Skills</NavLink>
           </nav>

@@ -1,7 +1,7 @@
 // Projects.jsx
 // -------------------
 // Projects page that showcases highlighted work 
-// (DoodleAI, Beatify, DieSpy,Resume site, and Rari Racing).
+// (DieSpy, DoodleAI, Beatify, Resume site, and Rari Racing).
 
 import ProjectCard from "../components/ProjectCard"; // ProjectCard component for individual project display
 
@@ -22,9 +22,37 @@ import rariRacingVideo from "../assets/rariRacing_preview.mp4";
 // Central project configuration array. Each object describes one project and
 // is spread into a ProjectCard. This keeps content and layout logic separate.
 const PROJECTS = [
-  // 1. DoodleAI
+  // 1. DieSpy
   {
-    title: "DoodleAI – Sketch Recognition Game",
+    title: "DieSpy – ML Dice Detection App",
+    context: "Capstone Project",
+    tech: [
+      "Kotlin",
+      "Android",
+      "TensorFlow Lite",
+      "YOLOv10",
+      "Firebase Firestore",
+      "Android Studio",
+    ],
+    description:
+      "Android app that uses a custom YOLOv10 model and TensorFlow Lite to detect and count physical dice rolls in real time via the phone camera. Complete with account and party creation with synced sessions, chat, and roll logs for remote or in person tabletop games. Download now on your android device through the available APK!",
+    bullets: [
+      "Integrated a TensorFlow Lite version of a custom-trained YOLOv10 model to perform real time dice detection directly on the device using the phone camera.",
+      "Trained the YOLOv10 model on tens of thousands of annotated dice images with augmentations (scaling, rotation, grayscale transforms, etc.), and designed post processing logic that cross references detections across multiple frames to stabilize results and achieve over 95% roll-count accuracy in testing.",
+      "Uses Firebase Firestore serving as a cloud backend to manage persistent user accounts, party sessions, roll history, and chat messages.",
+      "Developed in Android Studio using screens with Kotlin fragments and XML layouts, structured around dedicated manager classes for UI, ML integration, and backend interaction to keep concerns separated.",
+      "Packaged and distributed the app as an installable APK for android devices",
+    ],
+    imageSrc: dieSpyImage,
+    videoSrc: dieSpyVideo,
+    liveLink: "https://github.com/puscasp-mcmaster/DieSpy/releases/download/v1.0.0/DieSpy.apk",
+    liveLabel: "Download APK",
+    repoLink: "https://github.com/puscasp-mcmaster/DieSpy",
+  },
+
+  // 2. DoodleAI
+  {
+    title: "DoodleAI – Sketch Recognition",
     context: "Personal Project",
     tech: [
       "JavaScript",
@@ -51,7 +79,7 @@ const PROJECTS = [
     repoLink: "https://github.com/whabinski/doodleAI",
   },
 
-// 2. Beatify
+// 3. Beatify
   {
     title: "Beatify – Music Visualizer",
     context: "Personal Project",
@@ -75,35 +103,6 @@ const PROJECTS = [
     videoSrc: beatifyVideo,
     liveLink: "https://whabinski.github.io/beatify/",
     repoLink: "https://github.com/whabinski/beatify",
-  },
-
-
-  // 3. DieSpy
-  {
-    title: "DieSpy – ML Dice Detection App",
-    context: "Capstone Project",
-    tech: [
-      "Kotlin",
-      "Android",
-      "TensorFlow Lite",
-      "YOLOv10",
-      "Firebase Firestore",
-      "Android Studio",
-    ],
-    description:
-      "Android app that uses a custom YOLOv10 model and TensorFlow Lite to detect and count physical dice rolls in real time via the phone camera. Complete with account and party creation with synced sessions, chat, and roll logs for remote or in person tabletop games. Download now on your android device through the available APK!",
-    bullets: [
-      "Integrated a TensorFlow Lite version of a custom-trained YOLOv10 model to perform real time dice detection directly on the device using the phone camera.",
-      "Trained the YOLOv10 model on tens of thousands of annotated dice images with augmentations (scaling, rotation, grayscale transforms, etc.), and designed post processing logic that cross references detections across multiple frames to stabilize results and achieve over 95% roll-count accuracy in testing.",
-      "Uses Firebase Firestore serving as a cloud backend to manage persistent user accounts, party sessions, roll history, and chat messages.",
-      "Developed in Android Studio using screens with Kotlin fragments and XML layouts, structured around dedicated manager classes for UI, ML integration, and backend interaction to keep concerns separated.",
-      "Packaged and distributed the app as an installable APK for android devices",
-    ],
-    imageSrc: dieSpyImage,
-    videoSrc: dieSpyVideo,
-    liveLink: "https://github.com/puscasp-mcmaster/DieSpy/releases/download/v1.0.0/DieSpy.apk",
-    liveLabel: "Download APK",
-    repoLink: "https://github.com/puscasp-mcmaster/DieSpy",
   },
 
 
