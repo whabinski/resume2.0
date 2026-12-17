@@ -4,7 +4,6 @@
 // Includes about section with headshot, and a contact section, all using the
 // shared SideBySideSection layout component for consistent image/text pairing.
 
-import city from "../assets/city.jpeg";
 import profilePic from "../assets/profilePic.jpeg";
 import ringo from "../assets/ringo_dock.jpeg";
 import SideBySideSection from "../components/SideBySideSection";  //SidebySide layout component
